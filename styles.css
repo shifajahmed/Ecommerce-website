@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+.btn {
+  border-radius: 6px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 88, 155, 1),
+    rgba(255, 19, 111, 1) 100%
+  );
+  padding: 15px 35px;
+  border: none;
+  font-weight: 500;
+  color: white;
+}
+
+.common_aection_title {
+  font-weight: 600;
+  font-size: 36px;
+}
+
+.nav_top {
+  margin-top: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 10px 0;
+}
+.product_li{
+  position: relative;
+}
+.droupdown_nav_items{
+  position: absolute;
+  top: 100%;
+  left: -50%;
+  list-style: none;
+  background-color: white;
+  text-align: center;
+  width: 150px;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+-webkit-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+-moz-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+visibility: hidden;
+}
+
+.droupdown_nav_items li{
+ margin: 5px 0;
+ 
+ 
+}
+
+.product_li:hover .droupdown_nav_items {
+  visibility: visible;
+  top: 100%;
+  transition: 0.5s;
+}
+
+
+.search_parent {
+  position: relative;
+  color: #bababa;
+}
+
+.search_parent input {
+  border-radius: 66px;
+  padding: 8px 16px;
+  width: 508.94px;
+  height: 48px;
+  background: rgba(254, 234, 233, 1);
+  border: none;
+}
+
+.search_parent i {
+  position: absolute;
+  top: 17px;
+  right: 20px;
+}
+
+.nav_items {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+
+.nav_items li a {
+  text-decoration: none;
+  color: #707070;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Banner */
+.banner {
+  background-color: rgba(254, 234, 233, 1);
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  align-items: center;
+  padding: 28px;
+  border: 10px;
+  margin-top: 25px;
+}
+
+.banner h2 {
+  color: rgba(31, 31, 31, 1);
+  font-size: 56px;
+  font-weight: 600;
+}
+
+.banner p {
+  color: #4e4e4e;
+  max-width: 500px;
+  height: 97px;
+}
+
+.banner img {
+  width: 402px;
+  height: 378px;
+}
+
+.banner_price {
+  color: rgba(255, 19, 111, 1);
+  font-weight: bold;
+  font-size: 52px;
+  display: block;
+  margin-bottom: 0;
+}
+
+/*category_card*/
+.categories_section {
+  margin: 64px auto;
+}
+
+.categories_card_container {
+  display: flex;
+  gap: 26px;
+}
+.category_card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+}
+
+.category_card h3 {
+  color: white;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.category_card_1 {
+  background: linear-gradient(
+    151.85deg,
+    rgba(255, 156, 53, 1),
+    rgba(255, 208, 25, 1) 100%
+  );
+}
+.category_card_2 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 88, 155, 1),
+    rgba(255, 19, 111, 1) 100%
+  );
+}
+.category_card_3 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 88, 155, 1),
+    rgba(255, 19, 111, 1) 100%
+  );
+}
+
+/*shoes section*/
+.shoes_backpack_parent {
+  background-color: rgb(244, 244, 244);
+}
+
+.shoes_backpack_section_titile_parent {
+  display: flex;
+  justify-content: space-between;
+}
+
+.shoes_backpack_section_titile_parent h2 {
+  font-weight: bold;
+  font-size: 36px;
+}
+
+.shoes_backpack_section_titile_parent p {
+  font-size: 20px;
+  color: #ff9d00;
+}
+
+.shoes_section {
+  padding: 50px 0;
+}
+.shoes_card_container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.shoe_card {
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  padding: 25px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+-webkit-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+-moz-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.card_price {
+  display: block;
+  font-weight: 600;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.shoe_card img {
+  width: 336px;
+  height: 202px;
+}
+
+.shoe_card .btn {
+  background: black;
+}
+
+
+/*footer section*/
+.footer_section{
+  background-color: #fff2f1;
+  text-align: center;
+  padding: 25px 20px;
+  margin: 35px auto;
+  border-radius: 15px;
+
+}
+.contact_input_btn_parent {
+    display: flex;
+    justify-content: center;
+}
+
+.contact_input_btn_parent input{
+  border: none;
+  padding: 15px 152px;
+
+}
+
+.contact_input_btn_parent input .btn{
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}

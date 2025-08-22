@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E- Commerce website</title>
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!--Nav-->
+    <header class="nav_top container">
+      <nav>
+        <figure>
+          <img src="./assets/images/logo.png" alt="logo-png" />
+        </figure>
+
+        <div class="search_parent">
+          <input type="text" placeholder="Search" />
+          <i class=""></i>
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <ul class="nav_items">
+          <li><a href="#">Home</a></li>
+
+          <li class="product_li"><a href="#">Product
+          <i class="fa-solid fa-angle-down"></i>
+          </a>
+        <ul class="droupdown_nav_items">
+          <li><a href="#">Product 01</a></li>
+          <li><a href="#">Product 02</a></li>
+          <li><a href="#">Product 03</a></li>
+          <li><a href="#">Product 04</a></li>
+          <li><a href="#">Product 05</a></li>
+        </ul>
+        </li>
+
+
+          <li><a href="#backpack_section">Backpack</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--Banner-->
+    <section class="banner container">
+      <div>
+        <h2>Mi LED TV 4A PRO 32</h2>
+        <p>
+          Amet minim mollit non deserunt ullamco est sit aliqua dolor <br />
+          do amet sint. Velit officia consequat duis enim velit mollit. <br />
+          Exercitation veniam consequat sunt nostrud amet.
+        </p>
+        <span class="banner_price">$1289</span> <br />
+        <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <img src="./assets/images/banner-images/tv.png" alt="" srcset="" />
+    </section>
+
+    <!--Category Section-->
+    <section class="categories_section container">
+      <h2 class="common_aection_title">Categories</h2>
+      <div class="categories_card_container ">
+        <div class="category_card category_card_1">
+        <h3>Watch</h3>
+        <img src="./assets/images/categories/watch.png" alt="Watch">
+      </div>
+
+        <div class="category_card category_card_2">
+        <h3>Bag</h3>
+        <img src="./assets/images/categories/bag.png" alt="Bag">
+      </div>
+
+        <div class="category_card category_card_3">
+        <h3>Shoes</h3>
+        <img src="./assets/images/categories/shoes.png" alt="Shoes">
+      </div>
+      </div>
+    </section>
+
+    <!--Shoes & backpack section-->
+    <section clas="shoes_backpack_parent container">
+   <!--Shoes & backpack section-->
+    <div class="shoes_section container">
+       <div class="shoes_backpack_section_titile_parent">
+          <h2>Shoes</h2>
+          <p>See All</p>
+        </div>
+      <div class="shoes_card_container">
+      <div class="shoe_card">
+        <img src="./assets/images/shoes/shoe-1.png" alt="">
+        <h2>Reebok Dart Men’s Shoes</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+        <span class="card_price">$1289</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="shoe_card">
+        <img src="./assets/images/shoes/shoe-2.png" alt="">
+        <h2>Reebok Pump</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+        <span class="card_price">$1289</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="shoe_card">
+        <img src="./assets/images/shoes/shoe-3.png" alt="shoe">
+        <h2>Reebok All Terrain</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+        <span class="card_price">$1289</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+      </div>
+    </div>
+   <!--Backpack section-->
+    <div class="shoes_section container" id="backpack_section">
+       <div class="shoes_backpack_section_titile_parent">
+          <h2>Backpack</h2>
+          <p>See All</p>
+        </div>
+      <div class="shoes_card_container">
+      <div class="shoe_card">
+        <img src="./assets/images/bags/bag-1.png" alt="">
+        <h2>Ison Backpack</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.  </p>
+        <span class="card_price">$1289</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="shoe_card">
+        <img src="./assets/images//bags/bag-2.png" alt="">
+        <h2>Biaowang Backpack</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+        <span class="card_price">$799</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="shoe_card">
+        <img src="./assets/images//bags/bag-3.png" alt="shoe">
+        <h2>Dxyizu WS54 Smart</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+        <span class="card_price">$699</span>
+         <button class="btn">
+          BUY NOW <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+      </div>
+    </div>
+    </section>
+
+    <!--Footer-->
+    <section class="footer_section">
+      <h2>LET'S STAY IN TOUCH</h2>
+      <p>Get updates on sales specials and more</p>
+      <div class="contact_input_btn_parent">
+        <input type="text" placeholder="Enter your email"/>
+        <button class="btn">Send</button>
+      </div>
+    </section>
+  </body>
+</html>
