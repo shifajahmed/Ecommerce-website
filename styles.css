@@ -266,3 +266,15 @@ box-shadow: 0 4px 6px rgba(0,0,0,0.1);
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
 }
+
+/* --- Mobile Responsive Code --- */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 20px auto; 
+  }
+
+  .nav_top{
+    
+  }
